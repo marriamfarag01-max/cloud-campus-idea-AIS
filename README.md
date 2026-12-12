@@ -10,7 +10,4 @@ _To be added._
 _To be added._
 
 ## Benefits
-- Saves students time looking for a room
-- Reduces double bookings
-- Helps staff see how rooms are used
-- Allows users to cancel their bookings
+_To be added._
