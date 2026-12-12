@@ -14,4 +14,6 @@ Students often struggle to find a free study room on campus. They walk from room
 Students, study groups and the staff who manage rooms.
 
 ## Benefits
-_To be added._
+- Saves students time looking for a room
+- Reduces double bookings because everyone sees the same live schedule
+- Helps staff see how rooms are used
