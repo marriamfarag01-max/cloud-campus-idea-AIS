@@ -8,6 +8,7 @@ Students often struggle to find a free study room on campus. They walk from room
 - Students book a time slot from a phone or laptop
 - Booking data is stored in one shared cloud database
 - Users receive a confirmation and reminder
+- Users can cancel a booking to free the room
 
 ## Target users
 Students, study groups and the staff who manage rooms.
