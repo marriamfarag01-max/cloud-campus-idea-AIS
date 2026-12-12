@@ -11,6 +11,6 @@ _To be added._
 
 ## Benefits
 - Saves students time looking for a room
-- Reduces double bookings
+- Reduces double bookings because everyone sees the same live schedule
 - Helps staff see how rooms are used
 
